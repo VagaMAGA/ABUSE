@@ -1,8 +1,6 @@
 # ABUSE — copy-paste amounts for Remix (18 decimals)
 
-## Your wallet balance (all you have for stake pool)
-50 $A
-50000000000000000000000
+
 
 ## Step 3 — transfer to Hub (1 million)
 1000000000000000000000000
