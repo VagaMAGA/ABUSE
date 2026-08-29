@@ -9,9 +9,6 @@ Base + Farcaster mini app scaffold (foundation from EIGHT, without business logi
 - Farcaster mini app SDK
 - Foundry (contracts scaffold ready)
 
-## Setup
-
-```bash
 npm install
 git submodule update --init --recursive
 cp .env.example .env.local
