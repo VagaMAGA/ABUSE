@@ -3,10 +3,6 @@
 Base + Farcaster mini app scaffold (foundation from EIGHT, without business logic).
 
 ## Stack
-
-- Next.js 16 (App Router) + React 19 + Tailwind CSS v4
-- wagmi + viem on Base
-- Farcaster mini app SDK
 - Foundry (contracts scaffold ready)
 
 ## Setup
