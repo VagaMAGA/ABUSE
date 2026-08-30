@@ -1,4 +1,4 @@
-# ABUSE
+j# ABUSE
 
 Base + Farcaster mini app scaffold (foundation from EIGHT, without business logic).
 
